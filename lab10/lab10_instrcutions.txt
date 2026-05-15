@@ -1,0 +1,65 @@
+Steps to Fetch and Visualize Protein Structure Using Bio.PDB and PyMOL
+
+1. Install Required Python Libraries
+
+Open Command Prompt or PowerShell and run:
+
+pip install biopython
+
+2. Install PyMOL
+
+Download and install PyMOL from:
+
+https://pymol.org/2/
+
+3. Add PyMOL to System PATH
+
+• Open:
+  Control Panel → System → Advanced System Settings
+
+• Click:
+  Environment Variables
+
+• Under System Variables, select Path → Edit
+
+• Add the PyMOL installation folder path.
+
+Example:
+
+C:\Program Files\PyMOL\
+
+4. Verify PyMOL Installation
+
+Open PowerShell and run:
+
+pymol
+
+If PyMOL opens successfully, the installation is correct.
+
+5. Save the Python Program
+
+Save the program as:
+
+lab10.py
+
+6. Run the Python Program
+
+Open terminal in the project folder and run:
+
+python lab10.py
+
+7. Program Functionality
+
+The program will:
+
+• Download the protein structure from the Protein Data Bank (PDB)
+• Parse the protein structure using Bio.PDB
+• Select chain A from the protein
+• Print residue information
+• Save the structure as output_structure.pdb
+• Automatically open the structure in PyMOL for 3D visualization
+
+8. Output Files
+
+• pdb1tup.ent → Downloaded PDB structure
+• output_structure.pdb → Saved protein structure for visualization

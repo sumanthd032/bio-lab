@@ -1,0 +1,26 @@
+10(a). Protein Data Bank (PDB) and Its Use in Bioinformatics
+
+The Protein Data Bank (PDB) is an international repository that stores three-dimensional (3D) structural data of proteins, nucleic acids, and other biological macromolecules.
+
+The structures available in the PDB are obtained using experimental techniques such as X-ray crystallography, Nuclear Magnetic Resonance (NMR) spectroscopy, and Cryo-Electron Microscopy (Cryo-EM).
+
+The PDB database is widely used in bioinformatics and structural biology to study the structure and function of biomolecules.
+
+Uses of PDB in Bioinformatics
+
+• Studying Protein Structure
+Researchers use 3D protein structures to understand how proteins fold, function, and interact with other molecules within biological systems.
+
+• Drug Design and Discovery
+Structural information from the PDB helps scientists design drugs that can bind to specific proteins, enzymes, or receptors by targeting their active sites.
+
+• Structural Bioinformatics
+PDB files provide important structural information used for predicting the three-dimensional structure of proteins based on their amino acid sequences.
+
+• Understanding Molecular Interactions
+PDB structures help analyze interactions between proteins, DNA, RNA, ligands, and other biomolecules.
+
+• Protein Engineering
+Researchers use structural information from PDB to modify proteins for medical, industrial, and research applications.
+
+Thus, the Protein Data Bank plays an important role in molecular biology, computational biology, drug discovery, and bioinformatics research.

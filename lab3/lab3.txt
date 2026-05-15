@@ -1,0 +1,26 @@
+3(a). GenBank File Format and SeqRecord Object in Biopython
+
+The GenBank file format is a widely used format for storing nucleotide sequence data along with its associated annotations. It contains important biological information such as sequence features, gene names, protein functions, and locations of important regions in the sequence.
+
+A GenBank file mainly consists of two sections:
+
+1. Sequence Data
+This section contains the nucleotide or protein sequence.
+
+2. Annotations
+This section contains metadata such as gene names, protein functions, organism details, and locations of important features like exons and regulatory regions.
+
+In Biopython, the SeqRecord object is used to store both biological sequences and their annotations in a structured format. The sequence itself is stored as a Seq object, while additional information can also be attached.
+
+The SeqRecord object can store:
+
+• Annotations:
+Metadata such as gene names, function descriptions, and other biological information.
+
+• Features:
+Specific regions of the sequence such as coding regions, exons, promoters, and regulatory elements.
+
+• ID, Name, and Description:
+Information used to identify and describe the sequence.
+
+Using the SeqRecord object, Biopython allows users to export DNA sequences and their annotations into the GenBank file format using the SeqIO.write() method.

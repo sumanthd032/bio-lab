@@ -1,0 +1,45 @@
+Steps to Install MUSCLE and Run Multiple Sequence Alignment Program
+
+1. Install Python and Biopython
+
+Open Command Prompt or PowerShell and run:
+
+pip install biopython
+
+2. Download MUSCLE
+
+Download MUSCLE Version 3.8.31 from:
+https://www.drive5.com/muscle/downloads_v3.htm
+
+3. Install MUSCLE
+
+• Extract the downloaded ZIP file.
+• Rename the executable file to:
+
+muscle.exe
+
+• Create a folder:
+
+C:\Program Files\MUSCLE\
+
+• Copy muscle.exe into this folder.
+
+4. Verify MUSCLE Installation
+
+Open PowerShell and run:
+
+"C:\Program Files\MUSCLE\muscle.exe" -version
+
+If the version is displayed, MUSCLE is installed correctly.
+
+5. Run the Python Program
+
+Use the following line in the Python code:
+
+muscle_exe = r"C:\Program Files\MUSCLE\muscle.exe"
+
+The program will:
+• Read DNA sequences from the FASTA file
+• Perform Multiple Sequence Alignment using MUSCLE
+• Save the aligned sequences
+• Display the alignment result

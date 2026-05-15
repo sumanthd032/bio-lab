@@ -1,0 +1,54 @@
+Steps to Construct and Visualize a Phylogenetic Tree Using Biopython
+
+1. Install Required Python Libraries
+
+Open Command Prompt or PowerShell and run:
+
+pip install biopython
+pip install matplotlib
+
+2. Create the Alignment File
+
+Create a file named:
+
+aligned_sequences.aln
+
+Save the aligned sequences in Clustal format inside the file.
+
+Example:
+
+CLUSTAL W
+
+seq1    ATGCGTACGTA
+seq2    ATGCGTACGTC
+seq3    ATGCGTACGAG
+
+3. Save the Python Program
+
+Save the phylogenetic tree program as:
+
+lab9.py
+
+4. Run the Python Program
+
+Open terminal in the program folder and execute:
+
+python lab9.py
+
+5. Program Functionality
+
+The program will:
+
+• Read aligned DNA sequences from the alignment file
+• Calculate the distance matrix
+• Construct a phylogenetic tree using the UPGMA algorithm
+• Display the tree in text format
+• Visualize the phylogenetic tree graphically
+
+6. Output
+
+The program displays:
+
+• Distance matrix
+• ASCII representation of the phylogenetic tree
+• Graphical phylogenetic tree window

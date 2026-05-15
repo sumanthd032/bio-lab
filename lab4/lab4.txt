@@ -1,0 +1,33 @@
+4(a). Difference Between FASTA and GenBank File Formats and Conversion Process
+
+The FASTA and GenBank file formats are both commonly used for storing biological sequence data in bioinformatics, but they differ in the type of information they contain.
+
+1. FASTA Format
+
+• Structure:
+FASTA files contain a simple header line beginning with the '>' symbol, followed by the biological sequence.
+
+• Content:
+The FASTA format stores only the sequence data (DNA, RNA, or protein) and a short description or identifier. It does not contain detailed annotations such as gene names, sequence features, or functional information.
+
+2. GenBank Format
+
+• Structure:
+GenBank files contain detailed biological information along with the sequence data.
+
+• Content:
+In addition to the sequence, GenBank format stores annotations such as gene names, coding regions, exons, protein functions, sequence features, organism information, and references. This makes GenBank more informative and useful for biological analysis.
+
+Conversion Process from FASTA to GenBank
+
+To convert sequence data from a FASTA file into GenBank format while preserving the sequence and annotations, the following steps are performed:
+
+1. Read the FASTA file using Biopython to extract the sequence and description.
+
+2. Create a SeqRecord object to store the sequence along with annotations and metadata.
+
+3. Add annotations such as molecule type, gene name, and function to the SeqRecord object.
+
+4. Write the SeqRecord object into a GenBank file using the SeqIO.write() method.
+
+This process allows biological sequences and their associated information to be stored in a structured and annotation-rich GenBank format.

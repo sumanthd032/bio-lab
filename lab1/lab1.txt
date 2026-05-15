@@ -1,0 +1,39 @@
+1(a). Steps to Install Biopython in Python Environment
+
+To install Biopython in your Python environment, follow these steps:
+
+1. Ensure Python and pip are Installed
+
+First, verify that Python and pip (Python’s package installer) are installed on your system.
+
+Check the Python version using:
+
+python --version
+
+or
+
+python3 --version
+
+Check the pip version using:
+
+pip --version
+
+If Python or pip is not installed, install them before proceeding.
+
+2. Install Biopython
+
+Use pip to install Biopython by running the following command in the terminal or command prompt:
+
+pip install biopython
+
+If your system uses Python 3 separately, use:
+
+pip3 install biopython
+
+3. Verify the Installation
+
+After installation, open the Python interpreter and test the installation by importing a module from Biopython:
+
+from Bio.Seq import Seq
+
+If no error appears, Biopython has been installed successfully.

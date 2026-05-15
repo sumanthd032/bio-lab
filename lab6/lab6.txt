@@ -1,0 +1,22 @@
+6(a). Entrez and Fetching Nucleotide Sequences from NCBI Databases
+
+Entrez is a suite of tools developed by the National Center for Biotechnology Information (NCBI) that allows users to search, access, and retrieve data from various biological databases such as nucleotide sequences, protein sequences, genomes, and scientific literature.
+
+Entrez provides programmatic access through the Entrez Programming Utilities (E-utilities), which help users query databases like GenBank and retrieve sequence data, metadata, and related biological information.
+
+Uses of Entrez
+
+• Searching and retrieving nucleotide and protein sequence data from NCBI databases.
+
+• Fetching metadata such as:
+  - Organism name
+  - Gene description
+  - Sequence length
+  - Accession number
+  - Publication information
+
+• Accessing biological literature, genome information, and other molecular biology resources.
+
+In Biopython, the Entrez module is used to interact with the NCBI Entrez system. By providing an accession number or search query, users can retrieve sequence records and associated metadata from databases such as GenBank.
+
+The Entrez module allows researchers to automate biological data retrieval and perform bioinformatics analysis efficiently.
